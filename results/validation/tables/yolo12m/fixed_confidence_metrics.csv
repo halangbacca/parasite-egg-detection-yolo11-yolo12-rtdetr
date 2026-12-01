@@ -1,4 +1,4 @@
-﻿model,class_id,class,TP,FP,FN,matrix_actual_instances,matrix_class_predictions,precision_conf025,recall_conf025,f1_conf025
+﻿model,class_id,class_name,TP,FP,FN,matrix_actual_instances,matrix_class_predictions,precision_conf025,recall_conf025,f1_conf025
 yolo12m,0,Ascaris lumbricoides,152,17,55,207,169,0.8994082840236687,0.7342995169082126,0.8085106382978724
 yolo12m,1,Capillaria philippinensis,199,56,4,203,255,0.7803921568627451,0.9802955665024631,0.868995633187773
 yolo12m,2,Enterobius vermicularis,194,28,6,200,222,0.8738738738738738,0.97,0.919431279620853

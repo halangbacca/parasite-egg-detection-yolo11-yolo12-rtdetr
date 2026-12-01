@@ -1,4 +1,4 @@
-﻿model,class_id,class,images_with_class,instances,precision_at_max_mean_f1,recall_at_max_mean_f1,f1_at_max_mean_f1,AP50,AP50_95
+﻿model,class_id,class_name,images_with_class,instances,precision_at_max_mean_f1,recall_at_max_mean_f1,f1_at_max_mean_f1,AP50,AP50_95
 yolo12m,0,Ascaris lumbricoides,200,207,0.9612483009001612,0.7632850241545893,0.8509043251429703,0.9312662131815133,0.894738534159556
 yolo12m,1,Capillaria philippinensis,200,203,0.8223983345598443,0.9808633820742586,0.8946681498393778,0.9624330840159057,0.8312255567009366
 yolo12m,2,Enterobius vermicularis,199,200,0.9132526323785195,0.97,0.9407713422795989,0.9794662694955907,0.8804986131721517

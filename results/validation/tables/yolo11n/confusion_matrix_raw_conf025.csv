@@ -1,0 +1,13 @@
+﻿Predicted \ Actual,Ascaris lumbricoides,Capillaria philippinensis,Enterobius vermicularis,Fasciolopsis buski,Hookworm egg,Hymenolepis diminuta,Hymenolepis nana,Opisthorchis viverrine,Paragonimus spp,Taenia spp. egg,Trichuris trichiura,background
+Ascaris lumbricoides,139,0,0,0,2,0,8,0,6,1,0,30
+Capillaria philippinensis,1,194,6,0,0,0,7,8,0,0,26,36
+Enterobius vermicularis,0,1,185,0,1,0,10,0,0,0,0,21
+Fasciolopsis buski,0,0,0,181,0,1,0,0,1,0,0,5
+Hookworm egg,0,0,0,0,199,0,0,0,0,0,0,0
+Hymenolepis diminuta,43,0,0,10,0,199,15,0,8,0,0,21
+Hymenolepis nana,1,0,0,0,0,0,149,0,0,3,0,15
+Opisthorchis viverrine,0,2,0,0,0,0,0,188,0,0,1,9
+Paragonimus spp,20,0,0,0,0,0,0,0,187,0,1,26
+Taenia spp. egg,0,0,0,0,0,0,0,0,0,199,0,5
+Trichuris trichiura,0,0,0,0,0,0,0,0,0,0,168,14
+background,3,6,9,8,2,0,13,4,7,1,4,0

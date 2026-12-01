@@ -11,7 +11,7 @@ classes:
 - Hymenolepis nana
 - Opisthorchis viverrine
 - Paragonimus spp
-- Taenia spp. egg
+- Taenia spp
 - Trichuris trichiura
 number_of_classes: 11
 validation:

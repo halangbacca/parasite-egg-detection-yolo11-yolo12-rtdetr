@@ -1,0 +1,72 @@
+# IDE and editor settings
+.idea/
+.vscode/
+*.iml
+
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+
+# Virtual environments and local credentials
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local datasets and temporary cross-validation partitions
+/data/
+/dataset/
+/datasets/
+/train/
+/val/
+/all/
+/kfold/
+/notebooks/data/
+/notebooks/dataset/
+/notebooks/datasets/
+/notebooks/train/
+/notebooks/val/
+/notebooks/all/
+/notebooks/kfold/
+**/dataset.zip
+**/runs_detect_results.zip
+*.cache
+
+# Model checkpoints and local model exports
+/weights/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+*.safetensors
+
+# Newly generated experimental outputs (not archived results/)
+/runs/
+/notebooks/runs/
+/evaluation/runs/
+/evaluation_results/
+/notebooks/evaluation_results/
+/evaluation/evaluation_results/
+/outputs/
+/notebooks/outputs/
+
+# Temporary files and operating system metadata
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Research artifacts under results/ are intentionally retained.
+# Do not ignore CSV, XLSX, YAML, JSON, PNG or entire results/ directories.

@@ -1,6 +1,6 @@
-# Parasite Egg Detection with YOLO11, YOLO12 and RT-DETR
+# Parasite Egg Detection with YOLO11, YOLO12, YOLO26 and RT-DETR
 
-Research materials for a master's study on the automatic detection and classification of intestinal parasite eggs using deep learning. The study compares the predictive performance of 12 object detection models on the Chula-ParasiteEgg-11 dataset and investigates the internal stability of the YOLO11 family through five-fold cross-validation.
+Research materials for a master's study on the automatic detection and classification of intestinal parasite eggs using deep learning. The study compares the predictive performance of 17 object detection models on the Chula-ParasiteEgg-11 dataset and investigates the internal stability of the YOLO11 family through five-fold cross-validation.
 
 This repository contains documented experimental notebooks, recorded training and evaluation configurations, environment metadata and archived numerical results. The focus is the experimental object detection workflow, rather than the web or mobile application implementations. The materials are intended to support transparency, traceability and reproduction of the research procedures.
 
@@ -48,8 +48,9 @@ Keep the original training and validation partitions for the main experiments. C
 | --- | --- | ---: |
 | YOLO11 | n, s, m, l, x | 5 |
 | YOLO12 | n, s, m, l, x | 5 |
+| YOLO26 | n, s, m, l, x | 5 |
 | RT-DETR | l, x | 2 |
-| **Total** | | **12** |
+| **Total** | | **17** |
 
 The main training experiments used 50 epochs, a batch size of 16 and an input image size of 640 × 640 pixels. Five-fold cross-validation was performed for the five YOLO11 variants (25 fold-level training runs). The available model-specific YAML files record additional training settings from the original experiments; absolute paths, GPU identifiers and output paths are environment-specific.
 
@@ -62,7 +63,8 @@ The following structure reflects the published research files at the time this R
 ├── configs/
 │   ├── evaluation_config.yaml
 │   ├── rt-detr/
-│   └── yolo12/
+│   ├── yolo12/
+│   └── yolo26/
 ├── environment/
 │   ├── evaluation_environment.json
 │   └── evaluation_requirements.txt
@@ -75,6 +77,7 @@ The following structure reflects the published research files at the time this R
     ├── training/
     │   ├── yolo11/
     │   ├── yolo12/
+    │   ├── yolo26/
     │   └── rt-detr/
     └── cross_validation/
         └── yolo11/
@@ -90,7 +93,7 @@ The following structure reflects the published research files at the time this R
 | [`configs/`](configs/) | Archived evaluation configuration and available model-specific training parameters. |
 | [`environment/`](environment/) | Software and hardware metadata for the standardized evaluation. |
 | [`notebooks/`](notebooks/) | Documented experimental procedures. |
-| [`results/training/`](results/training/) | Per-epoch training and validation logs for all 12 model variants. |
+| [`results/training/`](results/training/) | Per-epoch training and validation logs for all 17 model variants. |
 | [`results/cross_validation/`](results/cross_validation/) | Five fold-level CSV logs per YOLO11 variant. |
 
 ## Computational Environment
@@ -150,7 +153,7 @@ The summary cell calculates the mean and sample standard deviation of selected f
 
 ### 4. Standardized Model Evaluation
 
-[`model_evaluation.ipynb`](notebooks/model_evaluation.ipynb) documents the evaluation of the 12 trained checkpoints on the original validation partition. It requires `evaluation/model_evaluation.py` and all 12 trained `.pt` checkpoints. These prerequisites are not yet present in the published repository. Once available, configure the dataset YAML, checkpoint directory, evaluation output directory and GPU device in the script. The notebook's relative script path assumes a working directory of `notebooks/`.
+[`model_evaluation.ipynb`](notebooks/model_evaluation.ipynb) documents the evaluation of the 17 trained checkpoints on the original validation partition. It requires `evaluation/model_evaluation.py` and all 17 trained `.pt` checkpoints. These prerequisites are not yet present in the published repository. Once available, configure the dataset YAML, checkpoint directory, evaluation output directory and GPU device in the script. The notebook's relative script path assumes a working directory of `notebooks/`.
 
 The archived evaluation protocol specifies:
 
@@ -173,7 +176,7 @@ The documented evaluation outputs include `global_metrics.csv`, `per_class_metri
 
 ## Archived Results
 
-The published training logs comprise 12 CSV files, one for each model. The cross-validation logs comprise 25 CSV files, five per YOLO11 variant. They are provided for inspection and subsequent analysis without repeating the training runs. Do not overwrite these records with newly generated outputs.
+The published training logs comprise 17 CSV files, one for each model. The cross-validation logs comprise 25 CSV files, five per YOLO11 variant. They are provided for inspection and subsequent analysis without repeating the training runs. Do not overwrite these records with newly generated outputs.
 
 Publication of the consolidated validation metrics, evaluation script and results visualization notebook is pending. Until those components and the trained checkpoints are available, the complete evaluation and visualization workflow cannot be reproduced from this repository alone. Model-specific YOLO11 training configuration files are also not yet included.
 

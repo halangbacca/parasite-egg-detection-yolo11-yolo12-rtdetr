@@ -1,0 +1,49 @@
+dataset: /home/jovyan/privado/dataset.yaml
+weights_directory: /home/jovyan/privado/pesos
+output_directory: /home/jovyan/privado/metricas_multiclasse_recalculadas
+classes:
+- Ascaris lumbricoides
+- Capillaria philippinensis
+- Enterobius vermicularis
+- Fasciolopsis buski
+- Hookworm egg
+- Hymenolepis diminuta
+- Hymenolepis nana
+- Opisthorchis viverrine
+- Paragonimus spp
+- Taenia spp. egg
+- Trichuris trichiura
+number_of_classes: 11
+validation:
+  split: val
+  imgsz: 640
+  batch: 16
+  workers: 8
+  max_det: 300
+  conf_standard: 0.001
+  iou_nms: 0.7
+  conf_confusion_matrix: 0.25
+  confusion_matrix_internal_conf_default: 0.25
+  confusion_matrix_matching_iou_default: 0.45
+  plots: true
+  half: false
+  rect: false
+  augment: false
+  agnostic_nms: false
+environment:
+  generated_at_utc: '2026-07-27T00:44:25.662504+00:00'
+  python_executable: /root/anaconda3/envs/lapixdl/bin/python
+  python_version: 3.11.10
+  platform: Linux-6.8.0-1044-nvidia-x86_64-with-glibc2.35
+  ultralytics: 8.4.107
+  torch: 2.5.1+cu124
+  torchvision: 0.20.1
+  numpy: 2.4.6
+  pandas: 2.2.3
+  openpyxl: 3.1.5
+  pyyaml: 6.0.2
+  cuda_available: true
+  torch_cuda: '12.4'
+  cudnn: 90100
+  device: '0'
+  gpu_name: NVIDIA H100 80GB HBM3

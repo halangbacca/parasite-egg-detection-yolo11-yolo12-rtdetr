@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-07-27T00:44:25.662504+00:00",
+  "python_executable": "/root/anaconda3/envs/lapixdl/bin/python",
+  "python_version": "3.11.10",
+  "platform": "Linux-6.8.0-1044-nvidia-x86_64-with-glibc2.35",
+  "ultralytics": "8.4.107",
+  "torch": "2.5.1+cu124",
+  "torchvision": "0.20.1",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "openpyxl": "3.1.5",
+  "pyyaml": "6.0.2",
+  "cuda_available": true,
+  "torch_cuda": "12.4",
+  "cudnn": 90100,
+  "device": "0",
+  "gpu_name": "NVIDIA H100 80GB HBM3"
+}
